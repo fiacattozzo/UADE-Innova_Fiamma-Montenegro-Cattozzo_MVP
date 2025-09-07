@@ -1,0 +1,8 @@
+streamlit
+PyPDF2
+openai-whisper
+moviepy
+transformers
+torch
+scikit-learn
+pyttsx3

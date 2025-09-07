@@ -1,0 +1,9 @@
+este es un txt de prueba para nuestro proyecto de aula multimodal de UADE
+
+trabajar acá: cd "C:\Users\Usuario\Desktop\FIAMMA CATTOZZO\UADE\UADE Innova"
+.\.venv\Scripts\activate
+
+
+para inicializar: streamlit run app.py
+
+
